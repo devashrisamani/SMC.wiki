@@ -39,13 +39,21 @@ Interview Key insights on [Miro board](https://miro.com/app/board/uXjVKo-luQk=/?
 
 
 # 2. Survey
-**Goals**:
+**Goals**: To collect quantitative and qualitative data from a larger sample of participants. The survey helps us to identify trends, patterns and preferences regarding collaborative cooking, creating more possibilities when identifying the problem space.
 
 **Total respondents**: 49
 
 **Key findings**:
+* Social media is the #1 tool people use to learn recipes from other cultures.
+* Survey participants agree (4) that authenticity in cooking is important.
+* Overcooked game is (surprisingly) played by many of our survey participants.
+* Majority of survey participants are familiar with recipe-sharing apps (tasty, yumly, cookpad, etc.).
+* Most participants have neutral opinions about being paired with people from another culture in cooking together.
+* Further evidence is shown below, including the survey questions, findings, and insights
 
 See the [survey questions](https://docs.google.com/forms/d/146G-OZpLWc4_6VQk7QY5By5GhxhzzYU8Q68DQua_f2c/prefill)
+
+The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQk=/?moveToWidget=3458764598746420994&cot=14)
 
 # 3. Probe
 **Goals**:
