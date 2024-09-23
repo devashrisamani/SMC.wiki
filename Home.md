@@ -14,6 +14,11 @@
 ## What is Our Project About?
 we want to create a online web-based tool to help international students who are cooking together in their communal kitchen in order to help them distribute tasks and collaborate easily in a limited kitchen space.
 
+## Project Timeline
+The project timeline is presented by the figure below taken from our project proposal presentation. While we understand that plans might change during the process, we believe having a set timeline could help us navigate our own team's internal deadline to meet the required milestones set by the course.
+
+<img width="860" alt="Screenshot 2024-09-23 at 12 28 52" src="https://github.com/user-attachments/assets/ceef255c-e854-4290-abb8-fcab51c43094">
+
 ## Team Charter
 
 [Nokia 3100_Charter-1.pdf](https://github.com/user-attachments/files/17092178/Nokia.3100_Charter-1.pdf)
