@@ -14,17 +14,27 @@ The research activities we did are:
 
 **Key findings**:
 * Participants had difficulty finding suitable traditional ingredients and adjusting to different cooking ware and induction stoves.
-* 
-* Further evidence is shown below, including the interview questions, transcript and key insights screenshots through analysis:
+* Participant mentioned searching for new ingredients using social media apps.
+* Students don't have time to follow a multi-step process so that does not give them the same satisfaction as when they eat home-cooked meals.
+* Cooking acts as a social event that brings people together and forms friendships, especially through collaborative cooking.
+* Cooking was a form of emotional support, and the participant cooked family recipes to feel at home. The sharing of this food with friends creates a strong connection between people and open new topics.
+
+
+* Further evidence is shown below, including the transcripts, interview questions, and key insights screenshots through analysis:
 
 Interview Transcripts
 1. [Interview document 1](https://docs.google.com/document/d/1LOaIT0O18xpzF6lBml4WTfxr3I4nnqDz-c6VFi5hlj4/edit)
-2. [Interview document 2](https://docs.google.com/document/d/19SIZxGl1rpK4f6pDFeY2pdFsqqhKyukZ/edit)
-3. [Interview document 3](https://docs.google.com/document/d/10ET07FlvWCI570z02kkHXh0Z0owE0533/edit)
+2. [Interview document 2](https://docs.google.com/document/d/10ET07FlvWCI570z02kkHXh0Z0owE0533/edit)
+3. [Interview document 3](https://docs.google.com/document/d/19SIZxGl1rpK4f6pDFeY2pdFsqqhKyukZ/edit)
+4. [Interview document 4](https://docs.google.com/document/d/1t7fWqVIRxkYmDTykccCyIdyTAn8Xu_f_GBBdiIWaQKA/edit#heading=h.xe332gqbcetw)
 
 
 <img width="675" alt="Screen Shot 2024-09-23 at 1 21 08 PM" src="https://github.com/user-attachments/assets/4946baaa-2b9e-4cdb-8cfb-3d11286b13ef"></img>
-<i>The interview questions</i>
+<br><i>The interview questions</i>
+
+Interview Key insights on [Miro board](https://miro.com/app/board/uXjVKo-luQk=/?moveToWidget=3458764598876610255&cot=14)
+
+<img width="292" alt="Screen Shot 2024-09-23 at 1 45 33 PM" src="https://github.com/user-attachments/assets/fa398b22-f303-4278-afcf-1eec8077673e">
 
 
 
@@ -34,6 +44,8 @@ Interview Transcripts
 **Total respondents**: 49
 
 **Key findings**:
+
+See the [survey questions](https://docs.google.com/forms/d/146G-OZpLWc4_6VQk7QY5By5GhxhzzYU8Q68DQua_f2c/prefill)
 
 # 3. Probe
 **Goals**:
