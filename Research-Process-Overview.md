@@ -6,6 +6,7 @@ The research activities we did are:
 2. Survey
 3. Probe
 4. Observation
+5. Competitive Analysis
 
 # 1. Interview
 **Goals**: To gain in-depth qualitative insights into participants’ motivation, experience and challenges related to collaborative cooking. We tried to gain insights into the decisions behind their behaviour and attitudes.
@@ -56,9 +57,12 @@ See the [survey questions](https://docs.google.com/forms/d/146G-OZpLWc4_6VQk7QY5
 The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQk=/?moveToWidget=3458764598746420994&cot=14)
 
 # 3. Probe
-**Goals**:
-**Total participants**:
+**Goals**: To gather detailed insights into participants' preferences during various cooking steps. By breaking down the cooking process, participants can indicate which steps they prefer to complete individually and which they prefer to collaborate on, providing a clearer understanding of their collaborative behaviours.
+
+**Total participants**: 20
+
 **Key findings**:
+
 
 # 4. Observation
 **Goals**: To observe participants in real-life settings, focusing on their behaviour and interactions while cooking in their kitchens. Observations allow us to collect contextual insights that participants would not be included in interviews or surveys.
@@ -79,3 +83,5 @@ The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQ
 <img width="489" alt="Screen Shot 2024-09-23 at 12 50 13 PM" src="https://github.com/user-attachments/assets/7770ff95-5bd3-405f-8607-fd647f6117ca"></img>
 <br>
 <i>Notes taken during the observation</i>
+
+# 5. Competitive Analysis
