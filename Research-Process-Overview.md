@@ -63,6 +63,10 @@ The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQ
 
 **Key findings**:
 
+![9601727066749_ pic](https://github.com/user-attachments/assets/c78749f0-34a3-4f69-8381-f59b68519c58)
+
+<i>The probe we created to fill in</i>
+
 
 # 4. Observation
 **Goals**: To observe participants in real-life settings, focusing on their behaviour and interactions while cooking in their kitchens. Observations allow us to collect contextual insights that participants would not be included in interviews or surveys.
@@ -85,3 +89,7 @@ The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQ
 <i>Notes taken during the observation</i>
 
 # 5. Competitive Analysis
+**Goals**: To compare our solution with existing ones (e.g., Overcooked, Cooking Mama) by analyzing their internal strengths and weaknesses, and identifying external opportunities and threats. This competitive analysis provided valuable insights into existing technologies and how they relate to our design, helping to identify areas for innovation and improvement.
+
+**Key findings**:
+
