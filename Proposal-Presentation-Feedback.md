@@ -1,3 +1,4 @@
+# Feedback
 * **Week:** 6
 * **Attendance:** Desi, Devashri, Cindy, Jeff, Pratik.
 * **Tutors:** Ben Matthews, Rosti, Lorraine.
@@ -10,3 +11,5 @@ The team decided to explore the possibility by including questions asking partic
 
 We also decided not to specify our user group at the moment, instead to collect more data using interviews, surveys, observations and probes, to identify key insights and possible design solutions.
 
+# Presentation Deck
+[Nokia 3100_DesignProposal.pdf](https://github.com/user-attachments/files/17092203/Nokia.3100_DesignProposal.pdf)
