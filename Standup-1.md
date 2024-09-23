@@ -3,7 +3,7 @@
 1. Narrow down scope (not so high level)
 2. Start prototyping and user testing
 3. Technical considerations (coding vs simulations)
-4. Specify context where tools will be used(ie. Where in communal kitchen like shared student accomodations; how many people using etc.)
+4. Specify context where tools will be used (ie. Where in communal kitchen like shared student accomodations; how many people using etc.)
 5. How to highlight social and mobile context: we are focusing on social aspects. 
 
 ---
