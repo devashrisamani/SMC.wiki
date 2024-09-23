@@ -8,19 +8,37 @@ The research activities we did are:
 4. Observation
 
 # 1. Interview
-Goals:
-Total participants interviewed:
-Key findings:
+**Goals**: To gain in-depth qualitative insights into participants’ motivation, experience and challenges related to collaborative cooking. We tried to gain insights into the decisions behind their behaviour and attitudes.
+
+**Total participants interviewed**: 5
+
+**Key findings**:
+* Participants had difficulty finding suitable traditional ingredients and adjusting to different cooking ware and induction stoves.
+* 
+* Further evidence is shown below, including the interview questions, transcript and key insights screenshots through analysis:
+
+Interview Transcripts
+1. [Interview document 1](https://docs.google.com/document/d/1LOaIT0O18xpzF6lBml4WTfxr3I4nnqDz-c6VFi5hlj4/edit)
+2. [Interview document 2](https://docs.google.com/document/d/19SIZxGl1rpK4f6pDFeY2pdFsqqhKyukZ/edit)
+3. [Interview document 3](https://docs.google.com/document/d/10ET07FlvWCI570z02kkHXh0Z0owE0533/edit)
+
+
+<img width="675" alt="Screen Shot 2024-09-23 at 1 21 08 PM" src="https://github.com/user-attachments/assets/4946baaa-2b9e-4cdb-8cfb-3d11286b13ef"></img>
+<i>The interview questions</i>
+
+
 
 # 2. Survey
-Goals:
-Total respondents:
-Key findings:
+**Goals**:
+
+**Total respondents**: 49
+
+**Key findings**:
 
 # 3. Probe
 **Goals**:
-Total participants:
-Key findings:
+**Total participants**:
+**Key findings**:
 
 # 4. Observation
 **Goals**: To observe participants in real-life settings, focusing on their behaviour and interactions while cooking in their kitchens. Observations allow us to collect contextual insights that participants would not be included in interviews or surveys.
@@ -38,7 +56,6 @@ Key findings:
 <img width="192" alt="Screen Shot 2024-09-23 at 12 52 18 PM" src="https://github.com/user-attachments/assets/8eb3b8f8-8112-4387-9739-804133c1bfe1"></img>
 <img width="242" alt="Screen Shot 2024-09-23 at 12 52 42 PM" src="https://github.com/user-attachments/assets/4baffe04-6177-4f09-b97a-524c885e41fc"></img>
 <br> 
-
 <img width="489" alt="Screen Shot 2024-09-23 at 12 50 13 PM" src="https://github.com/user-attachments/assets/7770ff95-5bd3-405f-8607-fd647f6117ca"></img>
 <br>
 <i>Notes taken during the observation</i>
