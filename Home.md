@@ -1,4 +1,4 @@
-# Hello 👋 We are Team #26 - NOKIA 3100
+# Hello 👋 We are Team NOKIA 3100 (#26)
 
 **Members:**
 1. Desi Ratna Mukti Umpuan
