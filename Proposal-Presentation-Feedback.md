@@ -1,6 +1,6 @@
-Week: 6
-Attendance: Desi, Devashri, Cindy, Jeff, Pratik.
-Tutors: Ben Matthews, Rosti, Lorraine.
+* **Week:** 6
+* **Attendance:** Desi, Devashri, Cindy, Jeff, Pratik.
+* **Tutors:** Ben Matthews, Rosti, Lorraine.
 
 Currently, we are considering developing something that focuses on international students who left their country and lived on their own for the first time. In those cases, they are dealing with isolation, adjustment to a new lifestyle, and cultural shock at the same time.
 
