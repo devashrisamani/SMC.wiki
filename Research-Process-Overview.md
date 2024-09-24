@@ -92,4 +92,19 @@ The insights of the survey on [Miro board](https://miro.com/app/board/uXjVKo-luQ
 **Goals**: To compare our solution with existing ones (e.g., Overcooked, Cooking Mama) by analyzing their internal strengths and weaknesses, and identifying external opportunities and threats. This competitive analysis provided valuable insights into existing technologies and how they relate to our design, helping to identify areas for innovation and improvement.
 
 **Key findings**:
+* Overcooked appeals to players because of its bright and quirky visual style and lighthearted tone.
+* Overcooked might get monotonous for the player's experience after a while.
+* The Cooking Mama video game series has found a place in casual gaming, especially among younger audiences and families.
+* Cooking Mama supports different digital platforms and uses AR and VR to improve its gameplay.
+* Further evidence is shown in the [Miro board](https://miro.com/app/board/uXjVKo-luQk=/?moveToWidget=3458764599319381812&cot=14) and the [Competitive Audit & SWOT Analysis](https://docs.google.com/spreadsheets/d/1beP7uF5oZOpq-yi1shPnF5rt6LXk1Ay1kkLsWPkL2KU/edit?usp=sharing) document.
+
+
+
+![image](https://github.com/user-attachments/assets/118c03bd-313d-4bc9-9ba3-5f8913b65e8a)
+![image](https://github.com/user-attachments/assets/e8e06310-03dc-4ef5-8ad1-4311fa7bc87f)
+
+
+![image](https://github.com/user-attachments/assets/81ee30c9-3c5d-4914-9493-c298ec95b6ff)
+![image](https://github.com/user-attachments/assets/1e103544-49be-4e9f-b151-aa87c27343ea)
+
 
