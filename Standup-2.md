@@ -8,6 +8,8 @@ Tutor's feedback here.
 
 # Links
 1. [Feature matrix](https://docs.google.com/spreadsheets/d/1C2LEOkgnawcbSwH_d-hDDhg07E6lj1Zx_mggkjXEMu8/edit?usp=drive_link)
+2. [Concept experience testing protocol](https://miro.com/app/board/uXjVKo-luQk=/?moveToWidget=3458764600735865131&cot=14)
+3. [Figma prototype](https://www.figma.com/design/8Gij0ukJnfvCn3r9xF9I0H/Blend-%26-Bond?node-id=1-23&t=a4k7OjDGwVbXmHmu-0)
 
 # What's next?
 1. Designing the high-fidelity mock-up
