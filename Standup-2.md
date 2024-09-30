@@ -1,5 +1,6 @@
 # Feedback
-Tutor's feedback here.
+1. You need to have some functionality working by next Wednesday.
+2. As long as you have the idea what would be build, the coding aspects are in the surface of communicating of the functionalities
 
 ***
 
