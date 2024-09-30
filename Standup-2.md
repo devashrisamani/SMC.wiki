@@ -1,1 +1,20 @@
-This is for Standup session 2
+# Feedback
+Tutor's feedback here.
+
+***
+
+# Stand-up 2 overview
+<img width="694" alt="Screenshot 2024-09-30 at 14 10 04" src="https://github.com/user-attachments/assets/868e02da-5c1d-48e2-94ca-78077e90d3cd">
+
+# Links
+1. [Feature matrix](https://docs.google.com/spreadsheets/d/1C2LEOkgnawcbSwH_d-hDDhg07E6lj1Zx_mggkjXEMu8/edit?usp=drive_link)
+
+# What's next?
+1. Designing the high-fidelity mock-up
+2. Get teaching team’s feedback
+3. Defining technical backlogs and distribute coding tasks
+4. Develop the prototype
+
+# Findings from User Testing
+
+
