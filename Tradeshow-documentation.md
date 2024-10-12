@@ -5,6 +5,8 @@ On this page, we documented the preparation for the tradeshow day (e.g., posters
 
 # 1. Marketing Artifacts
 ## Posters
+here
 ## Flyers
+here
 
 # 2. Photos & Snapshots
