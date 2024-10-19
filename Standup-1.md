@@ -1,4 +1,5 @@
 # Feedback from Tutor (Eli)
+Attendance: Desi, Devashri, Cindy, and Jeff
 
 1. Narrow down scope (not so high level)
 2. Start prototyping and user testing
